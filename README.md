@@ -1,3 +1,5 @@
+> [Bianca Alliance project history and handoff](BIANCA-HANDOFF.md)
+
 # NFT ERC721 Collection
 
 An all-in-one solution for `ERC721` collections. Build, test and deploy your smart contract, together with a totally
